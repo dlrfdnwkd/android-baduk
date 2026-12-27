@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg">
+  <img src="docs/images/banner-light.svg" alt="쉬운 바둑. 휴대폰 조작이 어려운 분을 위한 바둑 앱. 지금은 화면 설계 단계" width="100%">
+</picture>
+
 # 쉬운 바둑
 
 휴대폰 조작이 어려운 분을 위한 **단순한 바둑 앱**입니다. 인터넷 없이 AI와 둘 수 있게 하는 것이 목표입니다.
